@@ -8,9 +8,9 @@
 
 ## Live Demo & Deployment
 
-* **Live Deployment URL**: `https://agent-wallet-guard.onrender.com` *(Deployment Placeholder / Active on Render)*
-* **Interactive Operations Dashboard**: `https://agent-wallet-guard.onrender.com/app`
-* **Interactive API Documentation (Swagger)**: `https://agent-wallet-guard.onrender.com/docs`
+* **Live Deployment URL**: `https://agent-wallet-guard-04k6.onrender.com/` *(Deployment Placeholder / Active on Render)*
+* **Interactive Operations Dashboard**: `https://agent-wallet-guard-04k6.onrender.com/app`
+* **Interactive API Documentation (Swagger)**: `https://agent-wallet-guard-04k6.onrender.com/docs`
 
 ---
 
